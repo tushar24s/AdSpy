@@ -1,0 +1,5 @@
+:root { font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif; color: #0f172a; background: #f8fafc; }
+:root[data-theme="dark"] { color: #e5e7eb; background: #0b1220; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; display: block; }
+h1 { font-size: 28px; margin: 0; }
